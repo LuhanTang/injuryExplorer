@@ -2,9 +2,9 @@ Package: injuryExplorer
 Type: Package
 Title: Simple ER Injury Data Explorer Shiny App
 Version: 0.1.0
-Authors@R: person("Luhan", "Tang", email = "luhantang@example.com", role = c("aut", "cre"))
+Authors@R: person("Luhan", "Tang", email = "ltang072@ucr.edu", role = c("aut", "cre"))
 Author: Luhan Tang
-Maintainer: Luhan Tang <luhantang@example.com>
+Maintainer: Luhan Tang <ltang072@ucr.edu>
 Description: A small Shiny app for exploring ER injury data with summary plots and narrative filtering by body part.
 License: MIT + file LICENSE
 Encoding: UTF-8
